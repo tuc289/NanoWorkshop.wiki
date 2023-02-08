@@ -1,1 +1,0 @@
-Nanopore sequencing tutorial workshop for bacterial isolates. In this page, we will go over two parallel process of nanopore sequencing data using i) [GalaxyTrakr](https://galaxytrakr.org/root/login?redirect=%2F) and ii) [Unix shell](https://en.wikipedia.org/wiki/Unix_shell) command line using same bioinformatics tools
