@@ -1,10 +1,10 @@
-## Basecalling and demultiplexing
+## 1. Basecalling and demultiplexing
 
-## Sequencing reads quality control
+## 2. Sequencing reads quality control
 
-## Genome assembly
+## 3. Genome assembly
 
-## Genome polishing
+## 4. Genome polishing
 
-## Draft genome assessment
+## 5. Draft genome assessment
 
