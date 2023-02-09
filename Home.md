@@ -6,7 +6,6 @@ Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we w
 
 ## Table of contents 
 
-* [Getting started](#getting_started)
 * [Installation and configuration](#install_and_configure)
 * [Workflow](#workflow)
   * [Basecalling and demultiplexing](#basecalling)
