@@ -1,5 +1,7 @@
 ## Introduction
-
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE"><img src="https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" alt="IMAGE ALT TEXT"></a>
+</div>
 Welcome to the NanoWorkshop wiki!
 
 Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we will go over two parallel processes of Oxford nanopore sequencing data using i) [GalaxyTrakr](https://galaxytrakr.org/root/login?redirect=%2F) and ii) [Unix shell](https://en.wikipedia.org/wiki/Unix_shell) command line using same bioinformatics tools
