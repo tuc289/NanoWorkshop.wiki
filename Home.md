@@ -7,6 +7,8 @@ Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we w
 ## Table of contents 
 
 * [Installation and configuration](https://github.com/tuc289/NanoWorkshop/wiki/2.-Installation-and-configuration)
+  * Galaxy Trakr
+  * Unix command line
 * [Workflow 1. Genome assembly](https://github.com/tuc289/NanoWorkshop/wiki/3.-Workflow---1.-Genome-assembly)
   * Basecalling and demultiplexing
   * Sequencing reads quality control
