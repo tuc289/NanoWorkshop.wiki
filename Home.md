@@ -6,13 +6,15 @@ Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we w
 
 ## Table of contents 
 
-* [Installation and configuration](#install_and_configure)
-* [Workflow](#workflow)
-  * [Basecalling and demultiplexing](#basecalling)
-  * [Quality Control](#qualitycontrol)
-  * [Genome assembly](#genome_assembly)
-  * [Genome polishing](#genome_polishing)
-  * [Assembled genome assessment](#genome_assessment)
-* [Additional process](#Additional)
-  * [Hybrid assembly](#hybrid)
-* [References and resources](#references)
+* [Installation and configuration](https://github.com/tuc289/NanoWorkshop/wiki/2.-Installation-and-configuration)
+* [Workflow 1. Genome assembly](https://github.com/tuc289/NanoWorkshop/wiki/3.-Workflow---1.-Genome-assembly)
+  * Basecalling and demultiplexing
+  * Sequencing reads quality control
+  * Genome assembly
+  * Genome polishing
+  * Draft genome assessment
+* [Workflow 2. Downstream analysis](https://github.com/tuc289/NanoWorkshop/wiki/4.-Workflow-2.-Downstream-analysis)
+* [Additional tools](https://github.com/tuc289/NanoWorkshop/wiki/5.-Additional-process)
+  * Hybrid assembly by Unicycler
+  * Tricycler assembly
+  * Different genome assembly and polishing tools
