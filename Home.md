@@ -1,6 +1,6 @@
 ## Introduction
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=J1guaBTc_MQ"><img src="https://img.youtube.com/vi/J1guaBTc_MQ/0.jpg" alt="IMAGE ALT TEXT"></a>
+  <a href="https://www.youtube.com/watch?v="><img src="https://img.youtube.com/vi//0.jpg" alt="IMAGE ALT TEXT"></a>
 </div>
 
 
