@@ -1,7 +1,4 @@
 ## Introduction
-<div align="center">
-  <a href="https://www.youtube.com/watch?v="><img src="https://img.youtube.com/vi//0.jpg" alt="IMAGE ALT TEXT"></a>
-</div>
 
 https://user-images.githubusercontent.com/62360632/217938631-e84f58bf-c693-43e1-91c0-40ca58c1a09c.MP4
 
