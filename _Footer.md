@@ -1,1 +1,1 @@
-This wiki is created by Taejung Chung and Dr. Jasna Kovac 
+This wiki is created by Taejung Chung and Dr. Jasna Kovac from the Department of Food Science in The Pennsylvania State University
