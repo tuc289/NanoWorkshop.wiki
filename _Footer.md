@@ -1,1 +1,1 @@
-Hello
+This wiki is created by Taejung Chung and Dr. Jasna Kovac 
