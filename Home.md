@@ -18,5 +18,5 @@ Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we w
   * Genome polishing
   * Draft genome assessment
 * [Workflow 2. Downstream analysis](https://github.com/tuc289/NanoWorkshop/wiki/4.-Workflow-2.-Downstream-analysis)
-* [Pipeline automation](https://github.com/tuc289/NanoWorkshop/wiki/6.-pipeline-automation)
+* [Pipeline automation](https://github.com/tuc289/NanoWorkshop/wiki/5.-Pipeline-automation)
  
