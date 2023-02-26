@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Installation and configuration]]
+* Installation and configuration
   * [[Data preparation]]
   * [[GalaxyTrakr]]
   * [[Command line]]
