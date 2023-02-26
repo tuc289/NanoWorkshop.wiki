@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Insallation and configuration]]
+* [[Installation and configuration]]
 * [[Genome assembly]]
 * [[Downstream analysis]]
 * [[Pipeline automation]]
