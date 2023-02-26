@@ -1,7 +1,3 @@
-
-# Introduction
-
-
 # Sequencing reads quality check
 
 **Nanoplot** is a plotting and evaluating tool for long-read sequencing data. It will create a plot indicating reads length distribution and its quality scores. 
