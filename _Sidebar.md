@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Installation and configuration]]
   * [[Data preparation]]
+  * [[GalaxyTrakr]]
 * [[Genome assembly]]
 * [[Downstream analysis]]
 * [[Pipeline automation]]
