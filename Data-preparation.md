@@ -1,5 +1,3 @@
-## Data Preparation 
-
 After the sequencing run is over, you will get multiple i) fast5 files and ii) fastq files
 
 The FAST5 format is the standard sequencing output for Oxford Nanopore sequencers such as the MinION. In contrast to fastq files, a FAST5 file is binary and can not be opened with a standard text editor. 
