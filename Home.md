@@ -12,4 +12,5 @@ Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we w
 ![image](https://user-images.githubusercontent.com/62360632/219976863-15539a2c-cb81-4926-8466-6cbc619cf157.png)
 ![image](https://user-images.githubusercontent.com/62360632/219976873-d8846a89-a434-4a68-a3b3-e4d53d66bda3.png)
 
+Please use side bar on the right side to navigate pages
 
