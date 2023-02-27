@@ -1,6 +1,6 @@
-**Welcome to the NanoWorkshop wiki!**
+**Nanopore whole genome sequence analyses workshop**
 
-Nanopore sequencing tutorial workshop for bacterial isolates. In this wiki, we will go over two parallel processes of Oxford nanopore sequencing data using i) [GalaxyTrakr](https://galaxytrakr.org/root/login?redirect=%2F) and ii) [Unix shell](https://en.wikipedia.org/wiki/Unix_shell) command line using same bioinformatics tools. Please use side bar on the right side to navigate pages.
+This tutorial provides an overview of analyses of bacterial whole-genome sequences produced using a Nanopore sequencer. The tutorial shows the process of applying the same bioinformatics tools for Nanopore sequence analyses using i) [GalaxyTrakr](https://galaxytrakr.org/root/login?redirect=%2F) and ii) [Unix shell](https://en.wikipedia.org/wiki/Unix_shell) command line.
 
 
 ![image](https://user-images.githubusercontent.com/62360632/219976650-a0148cdd-4333-481c-9c6b-b57aec075a28.png)
