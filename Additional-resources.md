@@ -82,6 +82,16 @@ This will generate a single, large *.fastq* file [output file name].fastq
 
 ## Hybrid assembly
 
+[Unicycler](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005595) is an assembly pipeline for bacterial genomes. It can assemble [Illumina](http://www.illumina.com/)-only read sets where it functions as a [SPAdes](http://cab.spbu.ru/software/spades/)-optimizer. It can also assembly long-read-only sets ([PacBio](http://www.pacb.com/) or [Nanopore](https://nanoporetech.com/)) where it runs a [miniasm](https://github.com/lh3/miniasm)+[Racon](https://github.com/lbcb-sci/racon) pipeline. For the best possible assemblies, give it both Illumina and long reads, and it will conduct a short-read-first hybrid assembly.
+
+Source: https://github.com/rrwick/Unicycler
+
+<img width="613" alt="image" src="https://user-images.githubusercontent.com/62360632/227799651-29225726-b437-4b81-8161-1f2be1ce9257.png">
+
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/62360632/227799757-10bcb96e-1b1c-4679-89ef-57186c1feb55.png">
+
+
+
 ## FDA CFSAN SNPs pipeline
 
 NOTE: FDA CFSAN SNPs pipeline requires short-read Illumina reads. 
