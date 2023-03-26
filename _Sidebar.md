@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation and Configuration]]
-  * [GalaxyTrakr]()
-  * [Unix command line and conda]()
+  * [GalaxyTrakr](https://github.com/tuc289/NanoWorkshop/wiki/Installation-and-configuration#galaxytrakr)
+  * [Unix command line and conda](https://github.com/tuc289/NanoWorkshop/wiki/Installation-and-configuration#unix-command-line)
 * [Data preparation]()
   * [Upload your files into GalaxyTrakr]()
   * [Download sequence files from NCBI SRA]()
