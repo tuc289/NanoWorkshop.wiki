@@ -23,7 +23,7 @@ FASTQ files were created during the sequencing run by fast basecalling. In this 
 4. Click "Start"
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221432391-40ad227a-3476-4bb7-93f8-7521412a685f.png">
 
-## Concatenate fastq files
+**Concatenate fastq files**
 
 After uploading multiple fastq files, we first need to concatenate them into one file (dataset), so that we can use a single file (dataset) as input for further processing
 
@@ -41,9 +41,10 @@ After uploading multiple fastq files, we first need to concatenate them into one
 <img width="867" alt="image" src="https://user-images.githubusercontent.com/62360632/221433155-6528e555-4803-4c2e-9427-1f98ca3e19ec.png">
 
 
-
 _Command line example_
 ```
 cd <directory to all "passed" fastq files>
 cat *.fastq > [your sample name].fastq
 ```
+
+## Download sequence files from NCBI SRA
