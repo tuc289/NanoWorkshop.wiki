@@ -98,13 +98,30 @@ https://snp-pipeline.readthedocs.io/en/latest/readme.html
 
 https://doi.org/10.7717/peerj-cs.20
 
-**Usage in GalaxyTrakr**
 
-
-
-**SNP pipeline processess**
+**SNP pipeline processes**
 
 
 ![](https://snp-pipeline.readthedocs.io/en/latest/_images/SnpPipelineDataFlow.png)
 
 
+**Usage in GalaxyTrakr**
+
+1. Click "Shared Data" -> "Workflows"
+
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/62360632/227797043-0dcd62db-b8f8-4b56-9c80-f22a7fad298a.png">
+
+2. Search "CFSAN", and find "CFSAN SNP Pipeline"
+3. Click "Import" to import workflow into your account
+<img width="613" alt="image" src="https://user-images.githubusercontent.com/62360632/227797087-ecf4816e-0f54-4818-aa16-c46f6ca0c480.png">
+
+4. Click "Workflow" from the top panel
+5. Click play button on the right
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/62360632/227797119-28f512ec-c404-415e-8316-7c51f655c615.png">
+
+6. Provide two data
+  1) Reference .fasta file
+  2) Collection of Paired-end reads
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/62360632/227797153-a1ab4c9a-ffc5-4c9c-a221-298848dcb16d.png">
+
+7. Click "Run Workflow"
