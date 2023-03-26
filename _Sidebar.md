@@ -13,7 +13,7 @@
 
 Downstream analysis
   * [[Antimicrobial resistance and virulence genes screening]]
-  * [[Multi locus sequence typing]]
+  * [[Multi locus sequence typing (MLST)]]
   * [[in-silico serotyping]]
 * [[Pipeline automation]]
 * [[Additional resources]]
