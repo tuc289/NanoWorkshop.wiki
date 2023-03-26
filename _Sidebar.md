@@ -5,11 +5,12 @@
 * [Data preparation]()
   * [Upload your files into GalaxyTrakr]()
   * [Download sequence files from NCBI SRA]()
-* [Genome assembly and polishing]
+* [[Genome assembly and polishing]]
   * [Quality check]()
   * [Genome assembly]()
   * [Genome polishing]()
   * [Draft genome assessment]()
+
 Downstream analysis
   * [[Antimicrobial resistance and virulence genes screening]]
   * [[Multi locus sequence typing]]
