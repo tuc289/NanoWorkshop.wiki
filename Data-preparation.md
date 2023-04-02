@@ -48,3 +48,17 @@ cat *.fastq > [your sample name].fastq
 ```
 
 ## Download sequence files from NCBI SRA
+
+1. search "fasterq" from the tool menu
+
+2. Click "Faster Download and Extract Reads in FASTQ format from NCBI SRA"
+
+3-1. If you want to download data from one SRR accession (paired-end or single-end), select input type as "SRR accession"
+3-2. Input SRR accession (i.e., SRR1342234)
+3-3. Click "Execute"
+
+4-1. If you want to download multiple data from multiple SRR accessions, select input type as "List of SRA accession, one per line"
+4-2. upload .txt file (one SRA accession per line) using "Upload Data"
+4-3. Select uploaded .txt file
+4-4. Click "Execute"
+
