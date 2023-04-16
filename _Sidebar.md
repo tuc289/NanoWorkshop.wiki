@@ -20,5 +20,3 @@ Downstream analysis
   * [High accuracy basecalling](https://github.com/tuc289/NanoWorkshop/wiki/Additional-resources#high-accuracy-hac-basecalling-using-guppy)
   * [Hybrid assembly](https://github.com/tuc289/NanoWorkshop/wiki/Additional-resources#hybrid-assembly)
   * [High-quality SNPs identification by FDA CFSAN pipeline](https://github.com/tuc289/NanoWorkshop/wiki/Additional-resources#fda-cfsan-snps-pipeline) 
-
-* [[Pipeline automation]]
