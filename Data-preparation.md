@@ -69,7 +69,7 @@ cat *.fastq > [your sample name].fastq
 
 _Command line instruction (using SRA toolkit)_
 
-# Download data from NCBI (using SRA toolkit)
+### Download data from NCBI (using SRA toolkit)
 
 1. Fetch the tar files from the NCBI: 
 ```
@@ -108,7 +108,7 @@ These are the parameters we need to set up:
 fastq-dump --stdout -X 2 SRR390728
 ```
 
-the command should produce the following output
+The command should produce the following output
 ```
 Read 2 spots for SRR390728
 Written 2 spots for SRR390728
@@ -122,7 +122,7 @@ AAGTAGGTCTCGTCTGTGTTTTCTACGAGCTTGTGTTCCAGCTGACCCACTCCCTGGGTGGGGGGACTGGGT
 ;;;;;;;;;;;;;;;;;4;;;;3;393.1+4&&5&&;;;;;;;;;;;;;;;;;;;;;<9;<;;;;;464262
 ```
 
-##  How to download multiple files at the same time
+####  How to download multiple files at the same time
 
 The first thing we need is to create an accessing list, which is a file with all the sampleID you want to download. 
 Here's one example that you can use: 
@@ -134,7 +134,7 @@ SAMN03002640,SRR1556545,PRJNA259188
 ```
 The first column is the sampleID that we will feed into the fastq-dump to download, the second column is the runID that, and the third column is the name of the study just to keep an record. You can definetly add more information or less information for your purposes/own person habit but the sampleID is the required information. 
 
-### Next we will feed the accession list to the fastq-dump to download multiple files at the same time
+#### Next we will feed the accession list to the fastq-dump to download multiple files at the same time
 lets use nano to write this into a shell script called "fastq.sh"
 ```
 while read line; do
