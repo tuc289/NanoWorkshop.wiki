@@ -21,4 +21,4 @@ Downstream analysis
   * [Hybrid assembly](https://github.com/tuc289/NanoWorkshop/wiki/Additional-resources#hybrid-assembly)
   * [High-quality SNPs identification by FDA CFSAN pipeline](https://github.com/tuc289/NanoWorkshop/wiki/Additional-resources#fda-cfsan-snps-pipeline) 
 
-*[[Pipeline automation]]
+* [[Pipeline automation]]
