@@ -1,8 +1,8 @@
 ## High accuracy (hac) basecalling using Guppy
 
-Perform high accuracy basecalling from FAST5 files ([**guppy**](https://community.nanoporetech.com/protocols/Guppy-protocol/v/gpb_2003_v1_revaa_14dec2018/linux-guppy))
+Guppy performs high accuracy basecalling using fast5 files ([**guppy**](https://community.nanoporetech.com/protocols/Guppy-protocol/v/gpb_2003_v1_revaa_14dec2018/linux-guppy))
 
-Basecalling is the process of generating sequence data with base quality scores (.fastq) from the raw sequencing signal produced by the Nanopore MinION sequencer. In this workflow, we will use Guppy - the basecaller provided by the Oxford Nanopore Technologies (ONT). Guppy can also be used to trim the low quality reads and sequence barcode during basecalling. Rapid basecalling can be completed in real-time during the sequencing run. Alternatively, a high accuracy base-calling algorithm can be applied after completed sequencing run.
+Basecalling is the process of generating sequence data with base quality scores (in a fastq format) from the raw sequencing signal produced by the Nanopore MinION sequencer (fast5). In this workflow, we will use Guppy - the basecaller developed by the Oxford Nanopore Technologies (ONT). Guppy can also be used to trim the low quality reads and sequence barcode during basecalling. Rapid basecalling can be completed in real-time during the sequencing run. Alternatively, a high accuracy base-calling algorithm can be applied after completed sequencing run.
 
 Input files format - *.fast5*
 output files format - *.fastq*
@@ -10,9 +10,9 @@ output files format - *.fastq*
 
 **Installation**
 
-Unfortunately, ONT basecaller and barcode trimmer **guppy** is not available through conda installation. If you have an account from [Nanopore community](https://community.nanoporetech.com), you can find the download link from [download page](https://community.nanoporetech.com/downloads), or you can download using below commands 
+Unfortunately, ONT basecaller and barcode trimmer **Guppy** is not available through conda installation. If you have [Nanopore community](https://community.nanoporetech.com) account, you can find the Guppy download on the [download page](https://community.nanoporetech.com/downloads), or you can download it using the commands listed below. 
 
-**Please be aware that the provided link might *NOT* be linked to the latest version of the software**
+**Please note that the provided link might *NOT* be linked to the latest version of the software**
 
 ```
 cd /gpfs/scratch/$ID/
@@ -96,11 +96,11 @@ Source: https://github.com/rrwick/Unicycler
 
 NOTE: FDA CFSAN SNPs pipeline requires short-read Illumina reads. 
 
-The CFSAN SNP Pipeline uses reference-based alignments to create a matrix of SNPs for a given set of samples. The process generally starts off by finding a reference that is appropriate for the samples of interest, and collecting the sample sequence data into an appropriate directory structure. The SNP pipeline can then be used to perform the alignment of the samples to the reference. Once the sample sequences are aligned, a list of SNP positions is generated. The list of SNP positions is then used in combination with alignments of the samples to the reference sequence to call SNPs. The SNP calls are organized into a matrix containing (only) the SNP calls for all of the sequences.
+The CFSAN SNP Pipeline uses reference-based alignments to create a matrix of SNPs for a given set of genomes. The process generally starts off by identifying a reference that is appropriate for the analyzed genomes, and collecting the isolate sequence data in an appropriate directory structure. The SNP pipeline can then be used to perform the alignment of individual isolate's read to the the reference genome assembly. Once the isolate sequences are aligned, a list of high quality SNP positions is generated. The list of SNP positions is then used in combination with alignments of the samples to the reference sequence to call SNPs. The SNP calls are organized into a matrix containing (only) the SNP calls for all of the sequences.
 
-This software was developed with the objective of creating high quality SNP matrices for sequences from closely-related pathogens, e.g., different samples of Salmonella enteriditis from an outbreak investigation. The focus on closely related sequences means that this code is not suited for the analysis of relatively distantly related organisms, where there is not a single reference sequence appropriate for all the organisms for which an analysis is desired.
+This software was developed with the objective of creating high quality SNP matrices for sequences from closely-related pathogens, e.g., different isolates of _Salmonella_ Enteritidis to aid with an outbreak investigation. The focus on closely related genomes means that this program is not suited for the analysis of distantly related genomes.
 
-The CFSAN SNP Pipeline is written in Python with some embedded bash snippets. The code is designed to be straightforward to install and run from the command line. A configuration file supports customizing the behavior of the pipeline. In situations where additional customization is desired, the code is not highly complex and should be easy to modify as necessary.
+The CFSAN SNP pipeline is written in Python with some embedded bash snippets. The code is designed to be straightforward to install and run from the command line. A configuration file supports customizing the behavior of the pipeline. In situations where additional customization is desired, the code is not highly complex and should be easy to modify as necessary.
 
 reference : 
 
