@@ -42,19 +42,19 @@ Multiple plots can be used to represent the length and quality of sequence reads
 
 <img width="500" alt="Screen Shot 2023-02-19 at 5 00 54 PM" src="https://user-images.githubusercontent.com/62360632/219977775-179266ce-3d54-4653-a9e9-61f9441dbae1.png">
 
-This plot shows the relationship between the read length (x-axis) and read count (y-axis). You can find distribution of length from each read
+This plot shows the relationship between the read length (x-axis) and read count (y-axis). 
 
 <img width="500" alt="Screen Shot 2023-02-19 at 5 01 23 PM" src="https://user-images.githubusercontent.com/62360632/219977777-1207d7b0-a37f-4cf1-bcbd-2e6e59b65f16.png">
 
-This plot compare read lengths and their average read quality. Top-right direction will indicate long and good quality, bottom-left direction will indicate short and poor quality. 
+This plot shows the relationship between read length and average read quality. In the top-right area are long reads of good quality, whereas in the bottom-left area are short reads of poor quality. 
 
 
 # Genome assembly
 ![image](https://user-images.githubusercontent.com/62360632/219973554-7b6c6496-6d89-42e3-8996-71c826fee83a.png)
 
-**Genome assembly** (sequence assembly) is to aligning and merging fragments (reads) into longer sequence (contigs) in order to reconstruct the original sequence. We are expecting complete or nearly-complete chromosome and/or plasmids sequences using long-read sequencing.
+**Genome assembly** (sequence assembly) is the process of aligning and merging reads into longer sequences (contigs) in order to reconstruct the original genome sequence. Using long-read sequencing, it is possible to assemble complete or nearly-complete chromosome and/or plasmid sequences. 
 
-We will use a de-novo (meaning "reference free") genome assembler "Flye". Flye is a de-novo assembler for long read sequencers such as Nanopore or PacBio. 
+Here, we will use a _de novo _ (reference-free) genome assembler "Flye" that was developed for long read assembly.
 
 **Flye outline**
 
@@ -63,11 +63,11 @@ We will use a de-novo (meaning "reference free") genome assembler "Flye". Flye i
 **a**, A ‘genome’ with two 99% identical copies of a repeat R1 and two 99% identical copies of a repeat R2. Segments A, B, C, and D represent non-repetitive regions. **b**, A set of reads sampled from the genome. **c**, Two (misassembled) disjointigs AR1DR2A and R2CR1BR2C derived from the reads. **d**, Concatenate of the disjointigs. **e**, Repeat plot of the concatenate. **f**, Repeat graph constructed by ‘gluing’ vertices in the concatenate according to the repeat plot. For each two-dimensional point (x, y) in the repeat plot, we glue vertices x and y in the concatenate. **g**, Aligning reads against the repeat graph. **h**, Resolving the bridged repeat R1 and reconstructing its two copies R′1 and R′′1. The differences between each copy of this repeat and the consensus of this repeat are shown as small diamonds. **i**, Resolving the unbridged repeat R2 with two slightly diverged copies. Supplementary Note [4](https://www.nature.com/articles/s41587-019-0072-8#MOESM1) describes the Flye assembly of a simulated genome modeled after the genome shown in a.
 
 **Usage**
-1. Search and click "flye" from the tools
+1. Search and click "flye" in Tools search bar
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221434560-8f86295d-9ee5-4f67-9b57-c7bbd49d5d59.png">
 
-2. Select parameters you want to specify
+2. Select parameters:
    - Input reads (fastq) - DO NOT select individual fastq file, select concatenated dataset
    - Mode (We are using Nanopore raw reads, but if you have other types of reads, you can specify)
    - Minimum overlap between reads (By default, it is chosen automatically based on the read length distribution)
@@ -78,7 +78,7 @@ We will use a de-novo (meaning "reference free") genome assembler "Flye". Flye i
 
 3. Click "Execute" 
 
-Check new datasets are created on your history
+Confirm that the new datasets were created in your history
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221434648-5a4d2fc3-46a9-47d1-be1c-2a887657bbf0.png">
 
@@ -93,7 +93,7 @@ flye --nano-raw <your input file>.fastq
 
 **Results**
 
-On the History panel, you will see four different datasets were created
+In the History panel, you will see four different datasets that were created
 1. Flye: consensus - fasta file that we need for further processing
 2. Flye: assembly graph 
 3. Flye: graphical fragment assembly
@@ -102,11 +102,11 @@ On the History panel, you will see four different datasets were created
 
 # Genome polishing
 
-Microbial genome assembly using long-read sequences has a problem of their relatively lower accuracy of the reads (low quality reads) than the short-read sequencing platforms. Therefore, the genome polishing process after genome assembly can minimize the remaining errors in the genome assembly and ensure achieving a high-quality genome for downstream analysis. 
+Microbial genome assembly using long-read sequences has a problem of relatively lower accuracy of Nanopore long reads compared to Illumina short reads. Therefore, the genome polishing process after genome assembly can minimize the remaining errors in the genome assembly and improve assembly quality, which is important for downstream analysis. 
 
-Ideally, hybrid assembly (using both short-read and long-read) can capture advantages from both platforms (i.e., higher accuracy from short-read and longer length from long-read). However, using additional short-read requires more time and financial costs to generate data. In contrast, it is still possible to polish the genome using only the long-read produced by Nanopore. 
+Hybrid assembly (using both short and long reads, such as Nanopore and Illumina) can leverage the advantages of both short and long reads (i.e., higher accuracy of short reads and longer length of long reads). However, producing both short and long reads is more costly. In contrast, long read assemblies can be polished without additional costs to improve the quality of assemblies. 
 
-**Medaka** is a genome polishing tool to create consensus sequences and variant calls from nanopore sequencing data by neural networks applied a pileup of individual reads against an assembled draft genome. 
+**Medaka** is a genome polishing tool used to create consensus sequences and variant calls from Nanopore sequencing data by neural networks applied to a pileup of individual reads mapped against an assembled draft genome. 
 
 **Diagram of genome polishing**
 
@@ -119,7 +119,7 @@ Ideally, hybrid assembly (using both short-read and long-read) can capture advan
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221434933-b6550d19-ec93-4917-acc8-1b0c52ef1983.png">
 
 
-2. Select parameters you want to specify
+2. Select parameters:
    - Select basecalls (fastq reads file) - Concatenated fastq reads 
    - Select assembly (Output consensus from Flye) - **select Flye on data X:consensus**
    - Select model ([Nanopore flowcell chemistry]_[Nanopore device (min - minion)]_[basecalling strategy]_gXXX, e.g., r841_min_fast_g303)
@@ -145,7 +145,7 @@ medaka-consensus -i <input fastq file>
 
 **Results**
 
-On the History panel, you will see three different datasets were created
+In the History panel, you will see three different datasets that were created:
 1. medaka consensus pipeline: Consensus - This is a .fasta file of your final assembled draft genome
 2. medaka consensus pipeline: Consensus probabilities
 3. medaka consensus pipeline: Calls to draft
@@ -153,13 +153,13 @@ On the History panel, you will see three different datasets were created
 
 # Draft genome assessment
 
-After genome assembly and polishing, we can use this draft genome for downstream analyses (i.e., variant calling, gene annotation, SNPs identification, phylogenetic analysis, etc.). Before we move to downstream analyses, it is important to check the quality of assembled genome (draft genome).
-
-QUAST (Quality Assessment Tool for Genome Assemblies) is a widely used bioinformatics tool for evaluating genome assemblies. Several important outputs will be used to evaluate overall assembly quality (e.g., N50, Number of contigs, Total length of the assembly, GC%).
+After genome assembly and polishing, a draft genome can be used in downstream analyses (e.g., variant calling, gene annotation, SNPs detection, phylogenetic analysis). Before moving to downstream analyses, it is important to check the quality of an assembled genome.
+ 
+QUAST (Quality Assessment Tool for Genome Assemblies) is a commonly used bioinformatics tool for evaluation of the quality of genome assemblies. Several important outputs can be used to evaluate the overall assembly quality (e.g., N50, Number of contigs, Total length of the assembly, GC%).
 
 ![image](https://user-images.githubusercontent.com/62360632/143988245-29693950-a04d-4510-9501-ec9120871451.png)
 
-**N50** is the shortest contig length that needs to be included for covering 50% of the genome. Meaning, Half of the genome sequence is covered by contigs larger than or equal the N50 contig size. Meaning, The sum of the lengths of all contigs of size N50 or longer contain at least 50 percent of the total genome sequence.
+**N50** is the sequence length of the shortest contig at 50% of the total assembly length. Meaning that half of the genome length is covered by contigs larger than or equal to N50 contig size. The sum of the lengths of all contigs of size N50 or longer therefore captures at least 50 percent of the total genome length.
 
 **GC-content** (or guanine-cytosine content) is the percentage of nitrogenous bases in a DNA or RNA molecule that are either guanine (G) or cytosine (C). This measure indicates the proportion of G and C bases out of an implied four total bases, also including adenine and thymine in DNA and adenine and uracil in RNA.
 
@@ -169,7 +169,7 @@ QUAST (Quality Assessment Tool for Genome Assemblies) is a widely used bioinform
 
 <img width="864" alt="image" src="https://user-images.githubusercontent.com/62360632/221435198-d9e88036-8a07-430f-914d-eadcc0c24067.png">
 
-2. Select parameters you want to specify
+2. Select parameters:
    - Contigs/scaffolds file(s) (Input draft genome out from Medaka) - Use **"medaka consensus pipeline on data xx and data x:Consensus"**, you can also choose multiple output from medaka to make a combined report
    - Reads options (You can specify raw reads to compare to assembled genome, _optional_)
    - Type of assembly (Genome)
