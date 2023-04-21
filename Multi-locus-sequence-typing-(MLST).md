@@ -1,12 +1,12 @@
-[MLST](https://pubmlst.org/multilocus-sequence-typing) is a procedure to characterize/cluster isolates of bacterial species using sequences of multiple (seven) housekeeping genes. Approximately 450-500 bp internal fragments of each gene are used, as these can be accurately sequenced on both strands. Each housekeeping gene's different sequences present within a bacterial species are assigned as distinct alleles. Each isolate's alleles at each of the seven loci define the allelic profile or sequence type (ST).
+[MLST](https://pubmlst.org/multilocus-sequence-typing) is a microbial subtyping method that is based on seven housekeeping genes. Approximately 450-500 bp internal fragments of each gene (i.e., alleles) is used and compared among isolates to assess their similarity. Each novel allele sequence is arbitrarily assigned a novel allele type number and each novel combination of allele types is assigned a novel sequence type (STs). Isolates with the same ST are considered highly similar and may be identical.
 
 
 ![](https://www.applied-maths.com/sites/default/files/img/MLST.png)
 
-Scheme of MLST procedure. Strain A, B, and C have different sequence types (ST). 
+MLST scheme. Strain A, B, and C have different sequence types (ST). 
 
 
-In this workshop, we will use [MLST](https://github.com/tseemann/mlst), a bioinformatics tool to scan contig files against PubMLST typing schemes
+We will use [MLST](https://github.com/tseemann/mlst), a bioinformatics tool that scans contig files and compares sequences against PubMLST typing schemes.
 
 **Usage**
 
