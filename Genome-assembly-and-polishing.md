@@ -31,7 +31,7 @@ NanoPlot --fastq <Your fastq file>.fastq
 
 1. Table
 
-Summary statistics table contains multiple basic statistics related to the read length and quality. If reads are too short (lower read length N50) or have very low quality, consider (i) re-sequencing DNA or (ii) high accuracy basecalling using post-basecalling programs. 
+Summary statistics table contains multiple basic statistics related to the read length and quality. If reads are too short (lower read length N50) or have very low quality, consider (i) re-sequencing DNA or (ii) using high accuracy basecalling using post-basecalling programs. 
 
 <img width="720" alt="Screen Shot 2023-02-19 at 5 00 46 PM" src="https://user-images.githubusercontent.com/62360632/219977828-ea2c9593-3fd6-4369-9c88-17c4b0c45aca.png">
 
