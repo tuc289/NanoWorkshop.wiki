@@ -4,24 +4,24 @@ Go to: https://galaxytrakr.org and sign in
 
 <img width="606" alt="Screen Shot 2023-02-19 at 2 39 52 PM" src="https://user-images.githubusercontent.com/62360632/219977294-faec4cb9-c5e6-416d-93e4-1059bce1305f.png">
 
-1. Tools - You can search pre-installed bioinformatics tool 
+1. Tools - List of pre-installed bioinformatics tools 
 
 2. Menu 
 
-3. Analysis History - Process and results will be shown here
+3. Analysis History - Processes and results will be shown here
 
-You don't need any further configuration and/or installation if you use GalaxyTrakr. 
+You do not need install or configure any tools if you use GalaxyTrakr. 
 
 
 ## Unix command line 
 
-We need many bioinformatics programs to be installed to process nanopore sequencing data. Conda is a package and environment manager to make installing, executing, and managing multiple packages easier. 
+Multiple bioinformatics programs need to be installed to analyze Nanopore sequencing data. It is recommended to use Conda for program installation. Conda is a package and environment manager that makes installation, execution, and management of bioinformatics tools easier. 
 
-We are following instructions from [Conda website](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+This tutorial follows the instructions from [Conda website](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
 
 **Conda installation**
 
-We don't need a full function of conda so we will download and install Miniconda (a minimum version of conda) 
+Install Miniconda - a minimum version of Conda
 
 **System requirements**
 * 32- or 64-bit computer
@@ -43,25 +43,25 @@ For Linux - https://conda.io/projects/conda/en/latest/user-guide/install/linux.h
 
 1. Download the installer
 2. Double-click the .exe file
-3. Follow the instruction on the screen
-4. After installation is completed, open the "**Anaconda Prompt**" from the **Start** menu
+3. Follow the instructions on the screen
+4. After completed installation, open the "**Anaconda Prompt**" from the **Start** menu
 
 
 **For MacOS and Linux**
-Click the link above based on your OS, and right-click to the name of the installer, and click **"copy link"** 
+, click the link above that corresponds to your OS, right-click the installer, and click **"copy link"** 
 
 <img width="606" alt="Screen Shot 2023-02-19 at 1 46 09 PM" src="https://user-images.githubusercontent.com/62360632/219968620-620564fe-1b12-4114-a900-ff6ba429059d.png">
 
-Open your **terminal** and type the below 
+Open the **terminal** and type the following command:
 
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh >> 
 bash Miniconda3-latest-Linux-x86_64.sh -b ## URL should be changed based on your OS 
-## This URL should be replaced as what you copied from the previous step
+## This URL should be replaced with the text you copied in the previous step
 source ~/.bashrc
 ```
 
-Once your installation is completed, you can see **(base)** at the beginning of your terminal (or Anaconda prompt)
+Once the installation is completed, you will see **(base)** in your terminal (or Anaconda prompt)
 
 **Update conda to the latest version**
 
@@ -77,9 +77,9 @@ conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
 
-**Set up conda environment with required packages - and additional programs installation with initial configuration**
+**Set up conda environment with required packages and additional program installations with initial configuration**
 
-A conda environment is where you can install a collection of conda packages. The main advantage of using an environment is to avoid the different versions of the dependencies from different bioinformatics tools because you only can use the installed packages in the specific environment. 
+A conda environment is where you can install a collection of conda packages. The main advantage of using an environment is to avoid installing different versions of dependencies required by bioinformatics tools because you will only use the packages installed in the specific environment. 
 
 Create an environment
 
@@ -88,11 +88,11 @@ conda create -y --name Nanopore python=3.8
 conda activate Nanopore
 ```
 
-Now you can install packages for the specific environment
+Install packages for the specific environment
 
 **Install required packages**
 
-Conda is a helpful tool for managing many bioinformatics tools. We are now installing the packages we need for this workshop.
+Install packages needed for this workshop
 
 ```
 conda install -c bioconda medaka
