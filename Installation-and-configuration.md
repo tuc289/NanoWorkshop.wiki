@@ -10,7 +10,7 @@ Go to: https://galaxytrakr.org and sign in
 
 3. Analysis History - Processes and results will be shown here
 
-You do not need install or configure any tools if you use GalaxyTrakr. 
+You do not need to install or configure any tools if you are using GalaxyTrakr. 
 
 
 ## Unix command line 
