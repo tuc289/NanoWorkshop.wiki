@@ -41,7 +41,7 @@ After uploading multiple fastq files, first concatenate them into one file (data
 <img width="867" alt="image" src="https://user-images.githubusercontent.com/62360632/221433155-6528e555-4803-4c2e-9427-1f98ca3e19ec.png">
 
 
-_Command line example_
+# Command line example
 ```
 cd <directory to all "passed" fastq files>
 cat *.fastq > [your sample name].fastq
