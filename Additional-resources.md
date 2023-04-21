@@ -1,4 +1,4 @@
-## high accuracy (hac) basecalling using Guppy
+## High accuracy (hac) basecalling using Guppy
 
 Perform high accuracy basecalling from FAST5 files ([**guppy**](https://community.nanoporetech.com/protocols/Guppy-protocol/v/gpb_2003_v1_revaa_14dec2018/linux-guppy))
 
