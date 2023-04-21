@@ -1,6 +1,6 @@
-__Serotypes are groups within a single bacterial species which share distinctive surface structures. For _Salmonella_, the outermost portion of the cell's surface covering, called the O antigen, and a slender threadlike structure, called the H antigen, is part of the flagella. 
+Serotypes are groups of strains within a bacterial species that share a similar surface structure. For _Salmonella_, serotyping is carried out based on the surface O antigen and the flagellar H antigen.
 
-_in silico_ _Salmonella_ serotype predict different serotypes of _Salmonella_ using whole genome sequencing (WGS) data. Here, we use assembled genome to predict serotype of _Salmonella_ isolate.
+_in silico_ _Salmonella_ serotyping predicts a serotypes of _Salmonella_ based on the whole genome sequencing (WGS) data. We will use assembled genome to predict _Salmonella_ serotypes with SeqSero2.
 
 **Usage**
 
