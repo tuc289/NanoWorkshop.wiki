@@ -19,7 +19,7 @@
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221433703-cd1dd8b0-2804-47a1-a5bc-668f681f9688.png">
 
 
-_Command line example_
+## Command line example
 ```
 NanoPlot --fastq <Your fastq file>.fastq 
          --minlength 150 
@@ -83,7 +83,7 @@ Confirm that the new datasets were created in your history
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221434648-5a4d2fc3-46a9-47d1-be1c-2a887657bbf0.png">
 
 
-_Command line example_
+## Command line example
 ```
 flye --nano-raw <your input file>.fastq 
      -o out_dir <output directory name>
@@ -134,7 +134,7 @@ Hybrid assembly (using both short and long reads, such as Nanopore and Illumina)
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221434970-550c9ff7-6f0a-4ea1-a43c-b8539482fe77.png">
 
 
-_Command line example_
+## Command line example
 ```
 medaka-consensus -i <input fastq file> 
                  -d <output fasta file from Flye> 
@@ -183,7 +183,7 @@ QUAST (Quality Assessment Tool for Genome Assemblies) is a commonly used bioinfo
 
 
 
-_Command line example_
+## Command line example
 ```
 quast -i <your assembled genome in fasta format>
       --nanopore <your nanopore raw reads>
