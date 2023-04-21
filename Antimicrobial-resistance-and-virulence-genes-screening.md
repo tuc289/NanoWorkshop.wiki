@@ -31,7 +31,7 @@ Screening for virulence and Antimicrobial resistance genes can be done using a f
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221441350-289e8720-32a9-4b80-b120-06424ef3d6af.png">
 
 
-_Command line example_
+## Command line example
 ```
 ## Install ABRicate using conda
 conda install -c conda-forge -c bioconda -c defaults fabricate 
