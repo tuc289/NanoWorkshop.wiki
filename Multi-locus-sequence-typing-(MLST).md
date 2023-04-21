@@ -22,7 +22,7 @@ We will use [MLST](https://github.com/tseemann/mlst), a bioinformatics tool that
 3. Click "Execute"
 
 
-_Command line example_
+## Command line example
 ```
 ## install mlst package from conda
 conda install -c conda-forge -c bioconda -c defaults mlst
