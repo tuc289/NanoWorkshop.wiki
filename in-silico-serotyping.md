@@ -10,7 +10,7 @@ _in silico_ _Salmonella_ serotyping predicts a serotypes of _Salmonella_ based o
 4. Choose "k-mer mode" for analysis mode (genome assemblies only predicted by the k-mer workflow) 
 4. Click "Execute"
 
-_Command line example_
+## Command line example
 ```
 ## Install Seqsero2 package via conda
 conda install -c bioconda seqsero2=1.1.1
