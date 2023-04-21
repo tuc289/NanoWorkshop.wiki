@@ -1,4 +1,4 @@
-**ABRicate** is a mass screening tool for antimicrobial resistance or virulence genes. Multiple databases can be used such as **NCBI AMR database**, CARD, Redfinder, MEGARES, and **VFDB**).
+**ABRicate** is a mass sequence screening tool for antimicrobial resistance or virulence genes. The tool allows users to select from a variety of gene databases can be used, including **NCBI AMR database**, CARD, Redfinder, MEGARES, and **VFDB**).
 
 It supports assembled genomes, so we need a fasta file from our previous genome polishing session as input. 
 
