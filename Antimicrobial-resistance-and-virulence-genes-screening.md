@@ -1,30 +1,29 @@
-**ABRicate** is a mass sequence screening tool for antimicrobial resistance or virulence genes. The tool allows users to select from a variety of gene databases can be used, including **NCBI AMR database**, CARD, Redfinder, MEGARES, and **VFDB**).
+**ABRicate** is a mass sequence screening tool for antimicrobial resistance or virulence genes. The tool allows users to select from a variety of gene databases can be used, including **NCBI AMR database**, CARD, Redfinder, MEGARES, and **VFDB**.
 
-It supports assembled genomes, so we need a fasta file from our previous genome polishing session as input. 
-
+Screening for virulence and Antimicrobial resistance genes can be done using a fasta file, hence we will use a polished genome as an input for this analysis.
 
 
 
 **Usage**
 
-1. Search and click "ABRicate" from the tools (You can find two duplicated ABRicate from the list, but they are same, so choose whatever)
+1. Search and click "ABRicate" in the Tools search bar (there are two duplicates of ABRicate in the list - choose either of them)
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221441188-bbaa9412-d3b6-4fea-8a8b-41fb2ed1201f.png">
 
 2. Choose the input file **(medaka consensus pipeline on data XX and data XX: Consensus)**
 3. Click "Advanced options"
-4. Choose "Database to use", we will use "NCBI bacterial Antimicrobial Resistance Reference Gene Database" for AMR genes and "VFDB" for virulence genes - Please note that you need to run ABRicate on each database (one for AMR genes and the other for virulence genes)
+4. Choose "Database to use" and select "NCBI bacterial Antimicrobial Resistance Reference Gene Database" for antimicrobial resistance gene (ARG) detection and "VFDB" for virulence gene (VG) detection - Please note that you need to run ABRicate separately using each database (once for ARG and once for VG)
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221441271-99db67a3-f651-42a6-a1eb-df0ea5663694.png">
 
 5. Click "Execute"
 
-6. Upon completion, you will see GREEN colored dataset on the right panel
+6. Upon completion, you will see a GREEN colored dataset on the right panel
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221441421-9fd18f5a-8db4-4bb0-8a83-d3ae0e886bf5.png">
 
 
-7. (Optional) If you have multiple results of either AMR gene sor virulence genes you can combine results into matrix 
+7. (Optional) If you have multiple results for either ARG or VG, you can combine results into matrix that is easier to review: 
 * Choose "ABRicate Summary" from Tools
 * Choose multiple ABRicate results from "ABRicate output reports to summarize"
 * Click "Execute"
