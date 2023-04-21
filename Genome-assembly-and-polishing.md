@@ -1,14 +1,14 @@
 # Quality check
 
-**Nanoplot** is a plotting and evaluating tool for long-read sequencing data. It will create a plot indicating reads length distribution and its quality scores. 
+**Nanoplot** is a plotting and evaluating tool for long-read sequencing data. It will create a plot showing the distribution of reads lengths and quality scores. 
 
 **Usage**
 1. Search and click "nanoplot" from the tools
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221433588-b1899fad-beef-429f-95cc-1316dbb29675.png">
 
-2. Select parameters you want to specify
+2. Select parameters
    - Type of file (fastq)
-   - files (select your input file)
+   - Files (select your input file)
    - "Options for filtering or transforming input prior to plotting" (i.e., maximum reads length, minimum reads length, minimum quality scores etc.)
 
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221433620-1c15cd2a-d48f-4cba-98fc-e169be3e84d5.png">
@@ -31,18 +31,18 @@ NanoPlot --fastq <Your fastq file>.fastq
 
 1. Table
 
-Summary statistics table calculate multiple basic stats for your sample related to the read length and quality. If your reads are too short (lower read length N50) or have too poor quality, consider re-sequencing or high accuracy basecalling using post-basecalling programs. 
+Summary statistics table contains multiple basic statistics related to the read length and quality. If reads are too short (lower read length N50) or have very low quality, consider (i) re-sequencing DNA or (ii) high accuracy basecalling using post-basecalling programs. 
 
 <img width="720" alt="Screen Shot 2023-02-19 at 5 00 46 PM" src="https://user-images.githubusercontent.com/62360632/219977828-ea2c9593-3fd6-4369-9c88-17c4b0c45aca.png">
 
 
 2. Plots
 
-You can find multiple plots representing your sequence reads. The two most common plots are i) Histogram of read lengths and ii) Read lengths vs Average read quality plots
+Multiple plots can be used to represent the length and quality of sequence reads. The two most commonly used plots are (i) histogram of read lengths and (ii) read lengths vs. average read quality plots
 
 <img width="500" alt="Screen Shot 2023-02-19 at 5 00 54 PM" src="https://user-images.githubusercontent.com/62360632/219977775-179266ce-3d54-4653-a9e9-61f9441dbae1.png">
 
-This plot represent read length (x-axis) and count of reads (y-axis). You can find distribution of length from each read
+This plot shows the relationship between the read length (x-axis) and read count (y-axis). You can find distribution of length from each read
 
 <img width="500" alt="Screen Shot 2023-02-19 at 5 01 23 PM" src="https://user-images.githubusercontent.com/62360632/219977777-1207d7b0-a37f-4cf1-bcbd-2e6e59b65f16.png">
 
