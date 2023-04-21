@@ -32,6 +32,7 @@ One useful feature of Galaxy are workflows that can help you automate analyses b
 
 ![Screen Shot 2023-02-26 at 11 38 45 PM](https://user-images.githubusercontent.com/62360632/221475683-4c73c922-e678-4b52-861d-e9324cd480d6.png)
 
+https://galaxytrakr.org/u/tchung/w/nanopore-sequencing-process
 
 # Command line (bash script)
 
