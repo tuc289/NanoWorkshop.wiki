@@ -17,11 +17,11 @@ You do not need to install or configure any tools if you are using GalaxyTrakr.
 
 Multiple bioinformatics programs need to be installed to analyze Nanopore sequencing data. It is recommended to use Conda for program installation. Conda is a package and environment manager that makes installation, execution, and management of bioinformatics tools easier. 
 
-This tutorial follows the instructions from [Conda website](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html)
+This tutorial follows the instructions from [Conda website](https://conda.io/projects/conda/en/latest/user-guide/getting-started.html).
 
 **Conda installation**
 
-Install Miniconda - a minimum version of Conda
+Install Miniconda - a minimum version of Conda.
 
 **System requirements**
 * 32- or 64-bit computer
@@ -48,7 +48,7 @@ For Linux - https://conda.io/projects/conda/en/latest/user-guide/install/linux.h
 
 
 **For MacOS and Linux**
-, click the link above that corresponds to your OS, right-click the installer, and click **"copy link"** 
+, click the link above that corresponds to your OS, right-click the installer, and click **"copy link"**. 
 
 <img width="606" alt="Screen Shot 2023-02-19 at 1 46 09 PM" src="https://user-images.githubusercontent.com/62360632/219968620-620564fe-1b12-4114-a900-ff6ba429059d.png">
 
@@ -61,7 +61,7 @@ bash Miniconda3-latest-Linux-x86_64.sh -b ## URL should be changed based on your
 source ~/.bashrc
 ```
 
-Once the installation is completed, you will see **(base)** in your terminal (or Anaconda prompt)
+Once the installation is completed, you will see **(base)** in your terminal (or Anaconda prompt).
 
 **Update conda to the latest version**
 
