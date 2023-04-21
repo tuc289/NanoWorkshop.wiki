@@ -54,7 +54,7 @@ This plot shows the relationship between read length and average read quality. I
 
 **Genome assembly** (sequence assembly) is the process of aligning and merging reads into longer sequences (contigs) in order to reconstruct the original genome sequence. Using long-read sequencing, it is possible to assemble complete or nearly-complete chromosome and/or plasmid sequences. 
 
-Here, we will use a _de novo _ (reference-free) genome assembler "Flye" that was developed for long read assembly.
+Here, we will use a _de novo_ (reference-free) genome assembler "Flye" that was developed for long read assembly.
 
 **Flye outline**
 
