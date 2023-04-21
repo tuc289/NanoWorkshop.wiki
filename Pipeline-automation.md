@@ -1,4 +1,4 @@
-Automating the pipeline helps you save time waiting to stare at your monitor and occasionally check if a single step is completed. However, one small mistake when making workflow can change the following steps at once, so it must be carefully confirmed whether all parameters are set correctly.
+Pipeline automation can help you save time by running analyses in a batch. However, small mistakes in workflows can be costly in terms of time and compute costs. Hence, it is important to carefully confirm the accuracy of defined parameters used for running bioinformatics workflows.
 
 
 ![image](https://user-images.githubusercontent.com/62360632/221474787-bd9e79ef-1556-4c82-98f2-b120e4a8dcc7.png)
@@ -6,28 +6,28 @@ Automating the pipeline helps you save time waiting to stare at your monitor and
 
 # GalaxyTrakr
 
-One cool feature of Galaxy is to create workflows to automate your process. It is a very intuitive and easy-to-read feature to check how these workflows work. Multiple tools will be queued and run based on the order you set, meaning you don't have to wait for each step to be completed. 
+One useful feature of Galaxy are workflows that can help you automate analyses by using automatically feeding outputs of initial analyses as inputs into subsequent analyses steps. Multiple tools can be queued and run based on the order you set, meaning that you will not need to wait for each analysis step to be completed and manually initiate the next step. Workflows are a very intuitive and easy-to-read feature and are therefore easy to understand. 
 
 
 **Create a new workflow**
 
-1. On the menu panel, click "Workflow"
+1. In the menu panel, click "Workflow"
 2. Click "create" to make a new workflow
-3. Put the name and description of the workflow
-4. Search any tools you want to use from the "tools" panel on the left
-    - you probably first want to add "inputs" -> "input dataset"
-    - you can annotate your input dataset (i.e., raw nanopore reads)
-5. Find more tools and connect to the next step. One input dataset can be used for multiple tools
-6. Check all your pipeline is connected 
-7. Click the "Save workflow" icon on the right-top corner
+3. Provide the name and description of the workflow
+4. Search for any tools you would like to use from the "Tools" panel on the left side
+    - First add "inputs" -> "input dataset"
+    - Annotate your input dataset (i.e., raw nanopore reads)
+5. Find more tools and connect the to the next step (one input dataset can be used for multiple tools)
+6. Confirm that steps in your analysis pipeline are correctly connected 
+7. Click the "Save workflow" icon in the right-top corner
 
 **Running and editing a workflow**
 
-1. click "Workflow" from the menu panel
-2. Now you can see the workflow you just created
-3. To edit, click the workflow name and click "edit". This will lead you to the edit panel
-4. To run, click the ">" button on the right
-5. You can specify input file(s) and parameters
+1. Click "Workflow" from the menu panel
+2. You should be able to see the workflow you just created
+3. To edit the workflow, click the workflow name and click "edit" (this will lead you to the edit panel)
+4. To run the workflow, click the ">" button on the right side
+5. Specify input file(s) and parameters
 
 
 ![Screen Shot 2023-02-26 at 11 38 45 PM](https://user-images.githubusercontent.com/62360632/221475683-4c73c922-e678-4b52-861d-e9324cd480d6.png)
