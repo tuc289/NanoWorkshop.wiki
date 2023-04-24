@@ -75,7 +75,7 @@ cat *.fastq > [your sample name].fastq
 4-4. Click "Execute"
 
 
-#### Command line instruction (using SRA toolkit)
+#  Command line instruction (using SRA toolkit)
 
 ### Download data from NCBI (using SRA toolkit)
 
