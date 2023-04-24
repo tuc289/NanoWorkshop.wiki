@@ -11,9 +11,9 @@ Fastq files are created during the sequencing run by fast basecalling. In this w
 0. In most cases, you can find multiple fastq files in "[name of your experiment]/no_sample/[experiment information]/fastq_pass/[barcode number]/"
 
 For example
-```
+
 "Experiment_1/no_sample/20230412_1119_MC-112005_0_FAR12905_00f1237b/fastq_pass/barcode01"
-```
+
 
 1. Click "Upload data" from the Tools panel
 <img width="606" alt="image" src="https://user-images.githubusercontent.com/62360632/221432307-ff0d5d32-56c5-415d-910b-6447ad64169a.png">
